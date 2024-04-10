@@ -21,3 +21,5 @@
 **古役:大七星**
 
 字牌組成的七對子
+
+[兩倍役滿大全]https://mahjongsoul.club/content
