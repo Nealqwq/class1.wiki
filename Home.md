@@ -22,4 +22,4 @@
 
 字牌組成的七對子
 
-[兩倍役滿大全](https://mahjongsoul.club/content)
+[兩倍役滿大全](https://mahjongsoul.club/content/%E5%BD%B9%E7%A8%AE%E4%B8%80%E8%A6%A7?language=zh-hant)
